@@ -529,6 +529,8 @@ A atividade permitiu compreender o funcionamento básico dos mecanismos de auten
 - Medusa
 - VirtualBox
 - enum4linux
+- DVWA
+- smbclient
 
 ---
 

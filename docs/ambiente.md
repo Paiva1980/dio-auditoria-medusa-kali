@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Preparar um ambiente de laboratório isolado para estudo de mecanismos de autenticação utilizando Kali Linux, Medusa e Metasploitable 2.
+Preparar um ambiente de laboratório virtualizado e isolado para estudo de mecanismos de autenticação, avaliação de riscos associados a credenciais fracas e prática de medidas de mitigação utilizando Kali Linux, Medusa, Metasploitable 2 e DVWA.
 
 ---
 
@@ -10,63 +10,47 @@ Preparar um ambiente de laboratório isolado para estudo de mecanismos de autent
 
 ### Kali Linux
 
-Função:
-
-Máquina de auditoria utilizada para execução das ferramentas de segurança e análise dos serviços disponíveis na rede.
+- **Função:** Máquina de auditoria e análise utilizada para reconhecimento de rede, enumeração e execução das ferramentas de teste (Nmap, enum4linux e Medusa).
+- **Endereço IP (Host-Only):** 192.168.56.103
 
 ### Metasploitable 2
 
-Função:
-
-Máquina vulnerável utilizada para fins educacionais e simulação de cenários de teste.
+- **Função:** Máquina virtual vulnerável utilizada para fins educacionais e simulação de cenários de teste, incluindo serviços de rede e a aplicação web DVWA (Damn Vulnerable Web Application).
+- **Endereço IP (Host-Only):** 192.168.56.102
 
 ---
 
 ## Ambiente de Virtualização
 
-Software utilizado:
-
-- Oracle VirtualBox
+- **Software utilizado:** Oracle VirtualBox
+- **Escopo:** Duas máquinas virtuais configuradas em rede isolada para execução controlada das atividades de laboratório.
 
 ---
 
 ## Configuração de Rede
 
-Tipo de rede:
-
-- Host-Only Adapter
-
-Finalidade:
-
-Permitir a comunicação entre as máquinas virtuais em ambiente isolado, sem exposição à Internet.
+- **Tipo de rede:** Host-Only Adapter (rede interna do host)
+- **Finalidade:** Permitir a comunicação direta entre o Kali Linux e o Metasploitable 2 em ambiente controlado, evitando exposição direta à Internet durante os testes.
 
 ---
 
 ## Estrutura do Laboratório
 
-```text
-Kali Linux
+Kali Linux (192.168.56.103)
       │
       │
       ▼
-Host-Only Network
+Host-Only Network (VirtualBox)
       ▲
       │
       │
-Metasploitable 2
-```
+Metasploitable 2 (192.168.56.102)
 
 ---
 
 ## Evidências
 
-As imagens relacionadas à configuração do laboratório serão armazenadas na pasta:
-
-```text
-images/
-```
-
-Exemplos:
+As capturas de tela desta etapa estão armazenadas na pasta images/:
 
 - 01-virtualbox.png
 - 02-ip-kali.png
@@ -76,4 +60,4 @@ Exemplos:
 
 ## Resultado Esperado
 
-Com o ambiente configurado corretamente, as duas máquinas devem conseguir se comunicar através da rede Host-Only, permitindo a realização dos testes previstos no laboratório.
+Com o ambiente configurado corretamente e a rede Host-Only ativa, o Kali Linux e o Metasploitable 2 conseguem se comunicar entre si, fornecendo a base isolada e segura necessária para as etapas de reconhecimento (reconhecimento.md) e testes de autenticação (testes.md).

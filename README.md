@@ -2,33 +2,32 @@
 
 ## Descrição
 
-Este projeto foi desenvolvido como parte do desafio da Digital Innovation One (DIO) com o objetivo de estudar mecanismos de autenticação e compreender os riscos associados a credenciais fracas em ambientes controlados.
+Este projeto foi desenvolvido como parte do desafio final da formação Santander | Cibersegurança do Zero à Prática (Digital Innovation One - DIO), com o objetivo de estudar mecanismos de autenticação, compreender os riscos associados a credenciais fracas e praticar medidas de mitigação em um ambiente controlado.
 
-Foram utilizados o Kali Linux, a ferramenta Medusa e a máquina vulnerável Metasploitable 2 em uma rede virtual isolada no VirtualBox, com foco na análise de serviços e em medidas de prevenção.
+Foram utilizados Kali Linux, Medusa, Metasploitable 2 e DVWA em uma rede virtual isolada no VirtualBox, cobrindo reconhecimento, enumeração, testes de autenticação (FTP, formulário web e SMB), validação manual de acessos e recomendações de defesa.
 
-> **Aviso:** Este laboratório foi executado exclusivamente em ambiente virtualizado e controlado para fins educacionais e de auditoria de segurança.
+Aviso: Este laboratório foi executado exclusivamente em ambiente virtualizado e controlado para fins educacionais e de auditoria de segurança.
 
 ## Objetivos
 
-- Compreender conceitos de força bruta e *password spraying* em serviços de autenticação.
+- Compreender conceitos de força bruta e password spraying em serviços de autenticação.
 - Utilizar o Kali Linux e o Medusa em cenários práticos de auditoria.
-- Realizar reconhecimento e análise de serviços expostos no ambiente de laboratório.
-- Documentar comandos, wordlists, validações e recomendações de mitigação.
-- Publicar e versionar a documentação técnica no GitHub.
+- Realizar reconhecimento de portas/serviços (Nmap) e enumeração de rede/SMB (enum4linux).
+- Validar manualmente os resultados obtidos e propor recomendações de mitigação e hardening.
+- Documentar e versionar todo o processo técnico de forma estruturada no GitHub.
 
-## Ambiente Utilizado
+## Ambiente e Ferramentas
 
-| Componente | Função |
-|-----------|---------|
-| Kali Linux | Máquina de auditoria |
-| Metasploitable 2 | Máquina alvo vulnerável |
-| VirtualBox | Plataforma de virtualização |
-| Medusa | Ferramenta de teste de autenticação |
+- Kali Linux (192.168.56.103): Máquina de auditoria e análise
+- Metasploitable 2 (192.168.56.102): Máquina alvo vulnerável e hospedagem do DVWA
+- VirtualBox: Plataforma de virtualização com rede Host-Only isolada
+- Nmap e enum4linux: Descoberta de serviços e enumeração SMB
+- Medusa: Ferramenta de auditoria de autenticação (FTP, HTTP/DVWA e SMB)
+- Cliente FTP, navegador e smbclient: Validação manual de acessos e compartilhamentos
 
 ## Estrutura do Projeto
 
-```text
-dio-medusa-kali/
+dio-auditoria-medusa-kali/
 │
 ├── README.md
 ├── docs/
@@ -36,21 +35,25 @@ dio-medusa-kali/
 │   ├── reconhecimento.md
 │   ├── testes.md
 │   └── mitigacoes.md
-├── images/
-└── wordlists/
-```
+├── wordlists/
+│   ├── users.txt
+│   ├── smb_users.txt
+│   ├── pass.txt
+│   └── senhas_spray.txt
+└── images/
 
 ## Documentação
 
-- [docs/ambiente.md](docs/ambiente.md): configuração das máquinas virtuais e da rede no VirtualBox.
-- [docs/reconhecimento.md](docs/reconhecimento.md): identificação de hosts, conectividade e serviços ativos.
-- [docs/testes.md](docs/testes.md): execução dos cenários de teste (FTP, DVWA e SMB), comandos e validação de acessos.
-- [docs/mitigacoes.md](docs/mitigacoes.md): recomendações de defesa, hardening e boas práticas de autenticação.
+- docs/ambiente.md: Configuração das máquinas virtuais e da rede Host-Only no VirtualBox.
+- docs/reconhecimento.md: Identificação de hosts, conectividade, varredura de serviços e enumeração SMB.
+- docs/testes.md: Execução dos cenários de teste (FTP, DVWA e SMB), comandos, wordlists e validação manual.
+- docs/mitigacoes.md: Recomendações de defesa, hardening, políticas de senha e monitoramento.
 
-## Evidências
+## Evidências e Wordlists
 
-As imagens e capturas de tela utilizadas durante o projeto estão armazenadas na pasta `images`.
+- As capturas de tela de cada etapa estão armazenadas na pasta images/.
+- As listas de usuários e senhas utilizadas nos testes estão na pasta wordlists/.
 
 ## Conclusão
 
-Este laboratório permitiu consolidar conhecimentos práticos sobre segurança da informação, falhas comuns de autenticação e medidas de mitigação, além de estruturar a documentação técnica no GitHub.
+Este laboratório permitiu consolidar conhecimentos práticos sobre segurança da informação, falhas comuns de autenticação e medidas de mitigação, além de estruturar uma documentação técnica clara e rastreável no GitHub.
