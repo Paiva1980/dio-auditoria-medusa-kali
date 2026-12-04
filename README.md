@@ -46,10 +46,10 @@ dio-auditoria-medusa-kali/
 
 ## Documentação
 
-- docs/ambiente.md: Configuração das máquinas virtuais e da rede Host-Only no VirtualBox.
-- docs/reconhecimento.md: Identificação de hosts, conectividade, varredura de serviços e enumeração SMB.
-- docs/testes.md: Execução dos cenários de teste (FTP, DVWA e SMB), comandos, wordlists e validação manual.
-- docs/mitigacoes.md: Recomendações de defesa, hardening, políticas de senha e monitoramento.
+- [Configuração do Ambiente](docs/ambiente.md): Configuração das máquinas virtuais e da rede Host-Only no VirtualBox.
+- [Reconhecimento e Enumeração](docs/reconhecimento.md): Identificação de hosts, conectividade, varredura de serviços e enumeração SMB.
+- [Testes Realizados](docs/testes.md): Execução dos cenários de teste (FTP, DVWA e SMB), comandos, wordlists e validação manual.
+- [Recomendações de Mitigação](docs/mitigacoes.md): Recomendações de defesa, hardening, políticas de senha e monitoramento.
 
 ## Evidências e Wordlists
 
