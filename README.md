@@ -27,6 +27,7 @@ Aviso: Este laboratório foi executado exclusivamente em ambiente virtualizado e
 
 ## Estrutura do Projeto
 
+```text
 dio-auditoria-medusa-kali/
 │
 ├── README.md
@@ -41,6 +42,7 @@ dio-auditoria-medusa-kali/
 │   ├── pass.txt
 │   └── senhas_spray.txt
 └── images/
+```
 
 ## Documentação
 
